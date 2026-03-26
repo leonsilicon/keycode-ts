@@ -16,12 +16,6 @@ Build the npm package into `dist/`:
 bun run build
 ```
 
-Run the smoke-test script:
-
-```bash
-bun run demo
-```
-
 Import the package from `dist/` after building. The generated runtime data lives in `src/generated.ts`; generator code lives under `scripts/` and is not published.
 
 ## Source Data
